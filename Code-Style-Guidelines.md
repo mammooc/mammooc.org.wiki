@@ -9,6 +9,7 @@
     a, b = 1, 2
     1 > 2 ? true : false; puts "Hi"
     [1, 2, 3].each { |e| puts e }
+
     hash = {one: 1, two: 2}
     ```
 
@@ -60,3 +61,24 @@
       result
     end
     ```
+# Syntax
+* Use def with parentheses when there are arguments. Omit the parentheses when the method doesn't accept any arguments.
+    ```Ruby
+    def some_method
+      # body omitted
+    end
+
+    def some_method_with_arguments(arg1, arg2)
+      # body omitted
+    end
+    ```
+* Don't use brackets when calling methods. Except of nested Arguments.
+    ```Ruby
+    # bad
+    m1(m2(arg))
+    m1 m2 arg  # where belongs the arg?
+
+   # good
+   method arg1, arg2
+   m1 m2(arg)
+   ```
