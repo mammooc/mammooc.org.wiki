@@ -357,3 +357,9 @@ So instead of this:
     # Elsewhere, now with more clarity:
     remove_member user, skip_membership_check: true
    ```
+
+# Tests
+
+* Use `expect` syntax instead of `should` syntax
+
+* For RSpec usage see here: [RSpec Expectations](http://www.rubydoc.info/gems/rspec-expectations/frames)
