@@ -278,3 +278,82 @@
       end
     }x
     ```
+
+# Percent Literals
+
+* Use `%w` freely.
+    ```Ruby
+    STATES = %w(draft open closed)
+    ```
+
+* Use `%()` for single-line strings which require both interpolation and embedded double-quotes. For multi-line strings, prefer heredocs.
+    ```Ruby
+    # bad (no interpolation needed)
+    %(<div class="text">Some text</div>)
+    # should be "<div class=\"text\">Some text</div>"
+
+    # bad (no double-quotes)
+    %(This is #{quality} style)
+    # should be "This is #{quality} style"
+
+    # bad (multiple lines)
+    %(<div>\n<span class="big">#{exclamation}</span>\n</div>)
+    # should be a heredoc.
+
+    # good (requires interpolation, has quotes, single line)
+    %(<tr><td class="name">#{name}</td>)
+    ```
+
+* Use %r only for regular expressions matching more than one '/' character.
+   ```Ruby
+    # bad
+    %r(\s+)
+
+    # still bad
+    %r(^/(.*)$)
+    # should be /^\/(.*)$/
+
+    # good
+    %r(^/blog/2011/(.*)$)
+    ```
+
+# Hashes
+
+* Use the newer JSON syntax instead of the old rocket syntax.
+    ```ruby
+    # good
+    user = {
+      login: "defunkt",
+      name: "Chris Wanstrath",
+      "followers-count": 245678
+    }
+
+    # bad
+    user = {
+      :login => "defunkt",
+      :name => "Chris Wanstrath",
+      "followers-count" => 52390235
+    }
+    ```
+
+# Keyword Arguments
+
+Keyword arguments are recommended but not required when a method's arguments may otherwise be opaque or non-obvious when called. Additionally, prefer them over the old "Hash as pseudo-named args" style from pre-2.0 ruby.
+
+So instead of this:
+    ```Ruby
+    def remove_member(user, skip_membership_check=false)
+      # ...
+    end
+
+    # Elsewhere: what does true mean here?
+    remove_member(user, true)
+    Do this, which is much clearer.
+   
+    def remove_member(user, skip_membership_check: false)
+      # ...
+    end
+  
+    # Elsewhere, now with more clarity:
+    remove_member user, skip_membership_check: true
+   ```
