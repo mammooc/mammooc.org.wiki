@@ -3,12 +3,13 @@
 * Keep lines fewer than 80 characters.
 * Never leave trailing whitespace.
 * End each file with a blank newline.
-* Use spaces around operators, after commas, colons and semicolons, around { and before }.
+* Use spaces around operators, after commas, colons and semicolons, around { and before } (except Hashes).
     ```Ruby
     sum = 1 + 2
     a, b = 1, 2
     1 > 2 ? true : false; puts "Hi"
     [1, 2, 3].each { |e| puts e }
+    hash = {one: 1, two: 2}
     ```
 
 * No spaces after (, [ or before ], ).
