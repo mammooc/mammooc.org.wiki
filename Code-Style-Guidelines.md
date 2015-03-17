@@ -231,7 +231,7 @@
     
     # good
     email_with_name = "#{user.name} <#{user.email}>"
-    ``´
+    ```
 
 * Use double-quoted strings. Interpolation and escaped characters will always work without a delimiter change, and ' is a lot more common than " in string literals.
     ```Ruby
