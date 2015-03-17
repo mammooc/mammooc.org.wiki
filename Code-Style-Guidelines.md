@@ -61,6 +61,7 @@
       result
     end
     ```
+
 # Syntax
 * Use def with parentheses when there are arguments. Omit the parentheses when the method doesn't accept any arguments.
     ```Ruby
@@ -72,6 +73,7 @@
       # body omitted
     end
     ```
+
 * Don't use brackets when calling methods. Except of nested Arguments.
     ```Ruby
     # bad
@@ -82,3 +84,28 @@
    method arg1, arg2
    m1 m2(arg)
    ```
+
+* The `and` and `or` keywords are banned. It's just not worth it. Always use `&&` and `||` instead.
+* Never use `unless` with `else`.
+* Don't use parentheses around the condition of an `if/unless/while`.
+* Prefer `{...}` over `do...end` for single-line blocks. Avoid using `{...}` for multi-line blocks (multiline chaining is always ugly). Always use `do...end` for "control flow" and "method definitions" (e.g. in Rakefiles and certain DSLs). Avoid `do...end` when chaining.
+    ```Ruby
+    names = ["Bozhidar", "Steve", "Sarah"]
+
+    # good
+    names.each { |name| puts name }
+
+    # bad
+    names.each do |name|
+      puts name
+    end
+
+    # good
+    names.select { |name| name.start_with?("S") }.map { |name| name.upcase }
+  
+    # bad
+    names.select do |name|
+      name.start_with?("S")
+    end.map { |name| name.upcase }
+    ```
+
