@@ -221,3 +221,60 @@
     # good
     hash = { :one => 1, :two => 2, :three => 3 }
     ```
+
+# Strings
+
+* Prefer string interpolation instead of string concatenation:
+    ```Ruby
+    # bad
+    email_with_name = user.name + " <" + user.email + ">"
+    
+    # good
+    email_with_name = "#{user.name} <#{user.email}>"
+    ``´
+
+* Use double-quoted strings. Interpolation and escaped characters will always work without a delimiter change, and ' is a lot more common than " in string literals.
+    ```Ruby
+    # bad
+    name = 'Bozhidar'
+  
+    # good
+    name = "Bozhidar"
+    ```
+
+* Avoid using `+` when you need to construct large Strings or Arrays. Instead, use `<<`. Concatenation mutates the string instance in-place and is always faster than `+`, which creates a bunch of new string objects.
+    ```Ruby
+    # good and also fast
+    html = ""
+    html << "<h1>Page title</h1>"
+
+    paragraphs.each do |paragraph|
+      html << "<p>#{paragraph}</p>"
+    end
+    ```
+
+# Regular Expressions
+
+* Avoid using $1-9 as it can be hard to track what they contain. Named groups can be used instead.
+    ```Ruby
+    # bad
+    /(regexp)/ =~ string
+    ...
+    process $1
+
+    # good
+    /(?<meaningful_var>regexp)/ =~ string
+    ...
+    process meaningful_var
+    ```
+
+* Use `x` modifier for complex regexps. This makes them more readable and you can add some useful comments. Just be careful as spaces are ignored.
+    ```Ruby
+    regexp = %r{
+      start         # some text
+      \s            # white space char
+      (group)       # first group
+      (?:alt1|alt2) # some alternation
+      end
+    }x
+    ```
