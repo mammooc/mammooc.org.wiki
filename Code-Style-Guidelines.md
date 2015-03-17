@@ -149,4 +149,55 @@
     enabled = true if enabled.nil?
     ```
 
-* 
+* Use _ for unused block parameters.
+    ```Ruby
+    # bad
+    result = hash.map { |k, v| v + 1 }
+
+    # good
+    result = hash.map { |_, v| v + 1 }
+    ```
+
+# Naming
+
+* Use `snake_case` for methods and variables.
+* Use `CamelCase` for classes and modules. (Keep acronyms like HTTP, RFC, XML uppercase.)
+* Use `SCREAMING_SNAKE_CASE` for other constants.
+* The names of predicate methods (methods that return a boolean value) should end in a question mark. (i.e. `Array#empty?`).
+* The names of potentially "dangerous" methods (i.e. methods that modify `self` or the arguments, `exit!`, etc.) should end with an exclamation mark. Bang methods should only exist if a non-bang method exists.
+
+# Classes
+
+* Indent the public, protected, and private methods as much the method definitions they apply to. Leave one blank line above them.
+    ```Ruby
+    class SomeClass
+      def public_method
+        # ...
+      end
+  
+      private
+      def private_method
+        # ...
+      end
+    end
+    ```
+
+# Exceptions
+
+* Don't use exceptions for flow of control.
+    ```Ruby
+    # bad
+    begin
+      n / d
+    rescue ZeroDivisionError
+      puts "Cannot divide by 0!"
+    end
+
+    # good
+   if d.zero?
+     puts "Cannot divide by 0!"
+   else
+     n / d
+   end
+   ```
+
