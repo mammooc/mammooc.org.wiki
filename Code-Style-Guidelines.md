@@ -341,22 +341,23 @@
 Keyword arguments are recommended but not required when a method's arguments may otherwise be opaque or non-obvious when called. Additionally, prefer them over the old "Hash as pseudo-named args" style from pre-2.0 ruby.
 
 So instead of this:
+
     ```Ruby
     def remove_member(user, skip_membership_check=false)
       # ...
     end
-
+    
     # Elsewhere: what does true mean here?
     remove_member(user, true)
     Do this, which is much clearer.
-   
+    
     def remove_member(user, skip_membership_check: false)
       # ...
     end
-  
+    
     # Elsewhere, now with more clarity:
     remove_member user, skip_membership_check: true
-   ```
+    ```
 
 # Tests
 
