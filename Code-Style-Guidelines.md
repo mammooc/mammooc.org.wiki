@@ -109,3 +109,44 @@
     end.map { |name| name.upcase }
     ```
 
+* Avoid return where not required.
+    ```Ruby
+    # bad
+    def some_method(some_arr)
+      return some_arr.size
+    end
+
+   # good
+   def some_method(some_arr)
+     some_arr.size
+   end
+    ```
+* Use spaces around the `=` operator when assigning default values to method parameters.
+* Using the return value of = (an assignment) is ok.
+    ```Ruby
+    # bad
+    if (v = array.grep(/foo/)) ...
+
+    # good
+    if v = array.grep(/foo/) ...
+
+    # also good - has correct precedence.
+    if (v = next_value) == "hello" ...
+    ```
+
+* Use ||= freely to initialize variables.
+    ```Ruby
+    # set name to Bozhidar, only if it's nil or false
+    name ||= "Bozhidar"
+    ```
+
+* Don't use ||= to initialize boolean variables. (Consider what would happen if the current value happened to be false.)
+    ```Ruby
+    # bad - would set enabled to true even if it was false
+    enabled ||= true
+
+    # good
+    enabled = true if enabled.nil?
+    ```
+
+* 
