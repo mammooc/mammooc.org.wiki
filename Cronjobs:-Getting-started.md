@@ -1,6 +1,24 @@
-### This guide should help you to get started with our cronjobs on your localhost in a few seconds:
+# This guide should help you to get started with our cronjobs on your localhost in a few seconds:
 
-Make sure you have redis installed. 
+## Setting up
+
+**OS X:**
+``` bash 
+brew install redis
+```
+
+**Ubuntu:**
+``` bash
+wget http://download.redis.io/redis-stable.tar.gz
+tar xvzf redis-stable.tar.gz
+cd redis-stable
+make
+sudo make install
+```
+
+## Regular usage
+
+_Notice: Please execute the following tasks from within our project folder_
 
 Start the task scheduler:
 ``` bash
