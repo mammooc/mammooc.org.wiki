@@ -15,3 +15,4 @@ After you changed the config/schedule.rb file, make sure to update the crontab f
 ``` bash
 whenever --update-crontab
 ```
+This command have to be executed when setting up the cronjobs for the first time.
