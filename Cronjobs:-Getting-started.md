@@ -1,5 +1,6 @@
 ### This guide should help you to get started with our cronjobs on your localhost in a few seconds:
 
+Make sure you have redis installed. 
 
 Start the task scheduler:
 ``` bash
