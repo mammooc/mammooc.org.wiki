@@ -24,7 +24,7 @@ _Notice: Please execute the following tasks from within our project folder_
 
 Start the task scheduler:
 ``` bash
-Foreman start
+foreman start
 ```
 
 Fetch course data right now:
@@ -36,4 +36,4 @@ After you changed the config/schedule.rb file, make sure to update the crontab f
 ``` bash
 whenever --update-crontab
 ```
-This command have to be executed when setting up the cronjobs for the first time.
+This command has to be executed when setting up the cronjobs for the first time.
