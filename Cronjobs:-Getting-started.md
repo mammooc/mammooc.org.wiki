@@ -1,8 +1,10 @@
-# Redis, Foreman, Cronjobs
+# Redis, Cronjobs
 
 This guide should help you to get started with our cronjobs on your localhost in a few seconds:
 
 ## Setting up
+
+### Installation
 
 **OS X:**
 ``` bash 
@@ -16,6 +18,15 @@ tar xvzf redis-stable.tar.gz
 cd redis-stable
 make
 sudo make install
+```
+
+### Run Configuration
+
+Please ensure to launch to have the following launch configuration:
+
+```
+Webserver:        Unicorn
+Server arguments: -c ./config/unicorn.rb
 ```
 
 ## Regular usage
@@ -36,4 +47,4 @@ After you changed the config/schedule.rb file, make sure to update the crontab f
 ``` bash
 whenever --update-crontab
 ```
-This command has to be executed when setting up the cronjobs for the first time.
+This command has to be executed when setting up the cronjobs for the first time in order to start the timer.
