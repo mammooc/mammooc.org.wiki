@@ -22,9 +22,9 @@ sudo make install
 
 _Notice: Please execute the following tasks from within our project folder_
 
-Start the task scheduler:
+Start the reds server before starting the web server:
 ``` bash
-foreman start
+redis-server
 ```
 
 Fetch course data right now:
