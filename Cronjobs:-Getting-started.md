@@ -38,7 +38,7 @@ Start the reds server before starting the web server:
 redis-server
 ```
 
-Fetch course data right now:
+Fetch course data right now (optional):
 ```rake
 rake 'mammooc:update_course_data'
 ```
