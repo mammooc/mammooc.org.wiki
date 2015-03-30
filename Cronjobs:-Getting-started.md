@@ -22,7 +22,7 @@ sudo make install
 
 ### Run Configuration
 
-Please ensure to launch to have the following launch configuration:
+Please ensure to have the following launch configuration:
 
 ```
 Webserver:        Unicorn
