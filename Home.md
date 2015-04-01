@@ -4,6 +4,8 @@ Welcome to the mammooc wiki!
 * [[Definition of Done|Definition-of-Done]]
 * [[Code Style Guidelines|Code-Style-Guidelines]]
 * [[Cronjobs: Getting started|Cronjobs:-Getting-started]]
+* [[Mandrill local setup|Mandrill-local-setup]]
+* [[Headless Selenium Tests|Headless-Selenium-Tests]]
 
 ### MOOC Standard
 * [[Adjustments|MOOC-Standard---Adjustments]]
