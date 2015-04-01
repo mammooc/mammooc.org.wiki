@@ -1,4 +1,5 @@
-_Hint: Does not work on Mac OS. Please start Firefox in the background before running the tests: `open --hide /Applications/Firefox.app/Contents/MacOS/firefox`_
+_Hint: Does not work on Mac OS. Please start Firefox in the background before running the tests: `open --hide -a /Applications/Firefox.app/Contents/MacOS/firefox`_
+_Hint2: The hint does not work on OS X. At the moment, there is no solution for this._
 
 Implemented using [Headless Gem](https://github.com/leonid-shevtsov/headless).
 
