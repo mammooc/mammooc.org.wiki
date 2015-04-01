@@ -1,4 +1,3 @@
-_WORK IN PROGESS_
 # Install Git
 `sudo apt-get install git`
 
@@ -16,6 +15,7 @@ $ type rbenv
 [...]
 ```
 Now install the rbenv ruby-build plugin:
+
 `git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build`
 
 Then you can install Ruby:
