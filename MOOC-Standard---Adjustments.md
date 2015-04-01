@@ -4,3 +4,10 @@ https://github.com/openHPI/mooc-standards/blob/master/sampleCourse.xml
 ### Suggestions for Improvement
 * Subtitles + Subtitle Languages
 * open_for_registration (true/false)
+
+1.April (but no jokes)
+* add doubly linked list (uuid previous iteration, uuid following iteration), to track other iterations of courses
+* start_date and end_date was declared as not Null in our database, we remove that, because several mooc Providers (e.g. coursera, edX), do not provide these data in all cases (or never)
+* instructors - changing from array of String to String since we get only one String, even if there are multiple instructors, having an array make things more complicated for us
+* workload - previously we had minimum_weekly_workload and maximum_weekly_workload (as floats), but unfortunately nearly nobody gives us these values, and if we get some data about the workload, it is in most cases just a simple String (e.g. edX) That is why we reintroduce workload as String
+* maybe add connections between topic-related/required knowledge courses (thinking of course tracks)
