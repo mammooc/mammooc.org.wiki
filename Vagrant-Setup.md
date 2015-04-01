@@ -1,7 +1,16 @@
-# Install Git
+# Configuring your Vagrant Box
+## Set up rsync
+On Windows synchronization of shared folders is slow. NFS would be an alternative, but is not working on Windows. Another alternative is `rsync`.
+
+1. Install [MinGW](http://mingw.org/). It contains `rsync` and also a `ssh.exe` which is needed by `rsync` (this special one!).
+2. Add these directories to your `PATH` before Git or Cygwin: `<Path to MinGW Dir>\bin`and `<Path to MinGW Dir>\msys\<version>\bin`
+3. In your Vagrantfile append the parameter `type: 'rsync'`to the line `config.vm.synced_folder …`
+
+# Setting up the VM
+## Install Git
 `sudo apt-get install git`
 
-# Install rbenv and Ruby
+## Install rbenv and Ruby
 ```
 git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
@@ -21,13 +30,13 @@ Now install the rbenv ruby-build plugin:
 Then you can install Ruby:
 `rbenv install 2.2.0`
 
-# Install Rails
+## Install Rails
 ```
 gem install rails
 echo “gem: --no-document” >> ~/.gemrc
 ```
 
-# Install PostgreSQL
+## Install PostgreSQL
 ```
 sudo apt-get update
 sudo apt-get install postgresql libpq-dev
@@ -39,11 +48,11 @@ createuser -d -s vagrant
 exit
 ```
 
-# Install Redis
+## Install Redis
 `sudo apt-get install redis-server`
 
-# Install Xvfb
+## Install Xvfb
 `sudo apt-get install xvfb`
 
-# Install Firefox
+## Install Firefox
 `sudo apt-get install firefox`
