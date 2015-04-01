@@ -1,2 +1,10 @@
-Implemented using [Headless Gem](https://github.com/leonid-shevtsov/headless)
-First you need to install a virtual display server: `sudo apt-get install xvfb`
+Implemented using [Headless Gem](https://github.com/leonid-shevtsov/headless).
+
+
+You need to install a virtual display server:
+
+`sudo apt-get install xvfb`
+
+The spec_helper.rb is configured to start Selenium tests headless in one of the following cases:
+* Environment variable `USER` ist set to `vagrant` (which is the case when you run it from IntelliJ in a vagrant box)
+* Environment variable `HEALESS_TESTS`ist set to `true`
