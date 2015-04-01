@@ -1,5 +1,6 @@
-Implemented using [Headless Gem](https://github.com/leonid-shevtsov/headless).
+_Hint: Does not work on Mac OS. Please start Firefox in the background before running the tests: `open --hide /Applications/Firefox.app/Contents/MacOS/firefox`_
 
+Implemented using [Headless Gem](https://github.com/leonid-shevtsov/headless).
 
 You need to install a virtual display server:
 
