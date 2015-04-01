@@ -8,4 +8,4 @@ You need to install a virtual display server:
 
 The spec_helper.rb is configured to start Selenium tests headless in one of the following cases:
 * Environment variable `USER` ist set to `vagrant` (which is the case when you run it from IntelliJ in a vagrant box)
-* Environment variable `HEADLESS_TESTS`ist set to `true`
+* Environment variable `HEADLESS_TEST`ist set to `true`
