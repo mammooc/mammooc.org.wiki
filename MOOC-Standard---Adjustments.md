@@ -13,7 +13,7 @@ https://github.com/openHPI/mooc-standards/blob/master/sampleCourse.xml
 * maybe add connections between topic-related/required knowledge courses (thinking of course tracks)
 
 7.April (but no jokes)
-* introducing has_paid_version and has_free_version as Booleans, one of them has to be true (Courses are depending on the provider either free, paid or free&paid available. We want to cover all these possibilities. There was also the idea, to cover this within one integer variable, that expresses this possibilities, but multiple Booleans lead to a better understanding.)
+* introducing has_paid_version and has_free_version as Booleans, one of them has to be true (Depending on the provider, courses are either free, paid or free&paid available. We want to cover all these possibilities. There was also the idea, to cover this within one integer variable, that expresses this possibilities, but multiple Booleans lead to a better understanding.)
 
 
 ### openHPI API improvement requests
