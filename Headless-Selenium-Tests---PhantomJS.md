@@ -67,6 +67,7 @@ guide](http://phantomjs.org/build.html).)
 setenv PHANTOM_JS true
 ```
 * Run `grep -E "^setenv" /etc/launchd.conf | xargs -t -L 1 launchctl`
+* _Notice: You need to restart IntelliJ in order to apply this change_
 
 # Gem Headless for Ubuntu only
 
