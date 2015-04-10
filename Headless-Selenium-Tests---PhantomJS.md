@@ -23,7 +23,7 @@ dependencies* (you don't need Qt, or a running X server, etc.)
 * Download the [32 bit](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-i686.tar.bz2)
 or [64 bit](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-linux-x86_64.tar.bz2)
 binary.
-* Extract the tarball and copy `bin/phantomjs` into your `PATH` (move file it to /bin/)
+* Extract the tarball and copy `bin/phantomjs` into your `PATH` (move file to /bin/)
 
 ### Windows
 * Download the [precompiled binary](https://bitbucket.org/ariya/phantomjs/downloads/phantomjs-1.9.7-windows.zip)
