@@ -48,6 +48,9 @@ guide](http://phantomjs.org/build.html).)
 * Run `launchctl setenv PHANTOM_JS "true"` in your terminal
 * _Notice: You need to restart IntelliJ in order to apply this change_
 
+### Linux
+* add 'PHANTOM_JS=true' to file etc/enviroment (as sudo)
+
 # Gem Headless for Ubuntu only
 
 _Hint: Does not work on Mac OS. Please start Firefox in the background before running the tests: `open --hide -a /Applications/Firefox.app/Contents/MacOS/firefox`_
