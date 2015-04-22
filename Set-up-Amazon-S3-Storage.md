@@ -8,3 +8,5 @@
 
 ## install gem
 * https://github.com/aws/aws-sdk-ruby
+* put credentials into environment variables or a shared credentials ini file (don't forget heroku)
+  * we decided to set environment variables, so set AWS_REGION, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY (you can find them in the downloaded access-key file and http://docs.aws.amazon.com/general/latest/gr/rande.html)  
