@@ -4,6 +4,7 @@ https://github.com/openHPI/mooc-standards/blob/master/sampleCourse.xml
 ### Suggestions for MOOC Standard Improvement
 * Subtitles + Subtitle Languages
 * open_for_registration (true/false)
+* course information language (e.g. course lang. is spanish, but information on the course is provided in english) 
 
 1.April (but no jokes)
 * add doubly linked list (uuid previous iteration, uuid following iteration), to track other iterations of courses
