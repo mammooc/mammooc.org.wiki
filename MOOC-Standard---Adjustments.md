@@ -25,3 +25,5 @@ https://github.com/openHPI/mooc-standards/blob/master/sampleCourse.xml
 * Requirements (Wissens-Voraussetzungen für den Kurs, als Text, z.B. "Deep knowledge of underlying concepts of object oriented Programming.")
 * Costs (sofern vorhanden) + Price_Currency
 * Workload (Aufwand, sofern vorhanden)
+* Tracks (?)
+** with certifictae and costs information
