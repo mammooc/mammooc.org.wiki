@@ -15,5 +15,5 @@
 ## declare new class
 * Sample Code:
 * [Code]
-* you can choose classname freely
+* you can choose name of your class freely
 * for other methods and variables have a look at: http://docs.aws.amazon.com/sdkforruby/api/Aws/S3/Object.html 
