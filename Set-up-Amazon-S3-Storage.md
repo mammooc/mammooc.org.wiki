@@ -5,6 +5,7 @@
 * create a new user (in our case Manfred_Mammooc)
 * save password and access-keys
 * add user to group
+* to login with our user: https://344148666807.signin.aws.amazon.com/console
 
 ## install gem
 * https://github.com/aws/aws-sdk-ruby
@@ -51,3 +52,7 @@
 
 * you can choose name of your class freely
 * for other methods and variables have a look at: http://docs.aws.amazon.com/sdkforruby/api/Aws/S3/Object.html 
+* the storage class is set to 'REDUCED_REDUNDANCY' because it is cheaper
+* if you don't set the storage class it is set to STANDARD
+* more infos about reduced redundacy storage (RRS): http://aws.amazon.com/de/about-aws/whats-new/2010/05/19/announcing-amazon-s3-reduced-redundancy-storage/
+
