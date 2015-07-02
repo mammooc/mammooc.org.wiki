@@ -5,7 +5,6 @@
 * create a new user (in our case Manfred_Mammooc)
 * save password and access-keys
 * add user to group
-* to login with our user: https://422095727447.signin.aws.amazon.com/console
 
 ## install gem
 * https://github.com/aws/aws-sdk-ruby
