@@ -1,1 +1,1 @@
-| Xikolo | generic name for openHPI, openSAP, mooc.house, openUNE and the corresponding chinese platforms |
+Xikolo | generic name for openHPI, openSAP, mooc.house, openUNE and the corresponding chinese platforms
