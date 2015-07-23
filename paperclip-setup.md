@@ -8,3 +8,6 @@ brew install imagemagick
 
 for linux:
 sudo apt-get install imagemagick
+
+Take a look at the paperclip documentation for more info:
+https://github.com/thoughtbot/paperclip
