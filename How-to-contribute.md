@@ -27,8 +27,9 @@ How you run the application on localhost:
 
 For manual test in a deployed version:
 - Our dev-branch is deployed under: https://mammooc-dev.herokuapp.com/
-- Username: max@example.com or maxi@example.com
-- Password: 12345678
+- Username: ```max@example.com``` or ```maxi@example.com```
+- Password: ```12345678```
+- the database will be reset after each deployment  
 
 For any questions:
 
