@@ -1,3 +1,4 @@
+## How To Contribute
 We are happy about everyone who contributes to mammooc!
 Here is a little guide to simplify contributing for you: 
 
@@ -27,3 +28,15 @@ For manual test in a deployed version:
 - Our dev-branch is deployed under: https://mammooc-dev.herokuapp.com/
 - Username: Max Mustermann oder Maxi Musterfra
 - Passwort: 12345678
+
+For any question:
+1. open a new issue
+2. add the label 'question'
+3. Write down your question
+4. we will answer as soon as possible :)
+
+## How to report a bug
+1. open a new issue
+2. add label 'bug'
+3. describe the problem in a way that we can reconstruct what you have done
+4. add information about the browser you are using
