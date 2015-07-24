@@ -27,7 +27,7 @@ How you run the application on localhost:
 
 For manual test in a deployed version:
 - Our dev-branch is deployed under: https://mammooc-dev.herokuapp.com/
-- Username: Max Mustermann oder Maxi Musterfra
+- Username: Max Mustermann oder Maxi Musterfrau
 - Passwort: 12345678
 
 For any questions:
