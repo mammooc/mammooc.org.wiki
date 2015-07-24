@@ -10,7 +10,7 @@ Here is a little guide to simplify contributing for you:
  - You can find all tests in the spec directory
  - To run all tests: ```rspec```
 4. Create Pull request
- - if your request get two times a +1, we will merge your request 
+ - if your request gets two times a +1, we will merge your request 
 
 If you want to do a perfect job:
 - have a look at our [Code Style Guideline](Code Style Guidelines)
