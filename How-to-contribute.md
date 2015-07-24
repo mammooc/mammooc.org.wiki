@@ -29,7 +29,8 @@ For manual test in a deployed version:
 - Username: Max Mustermann oder Maxi Musterfra
 - Passwort: 12345678
 
-For any question:
+For any questions:
+
 1. open a new issue
 2. add the label 'question'
 3. Write down your question
