@@ -21,8 +21,9 @@ How you run the application on localhost:
 1. please have a look at our environment variables
  - some of them are marked as necessary, these have to be set for running the application
 2. we use passenger
- - to start the application: ```passenger start --ssl --ssl-certificate ./ssl/mammooc.pem -ssl-certificate-key ./ssl/mammooc.key```
+ - to start the application: ```passenger start```
  - the application is available: ```localhost:3000``` 
+ - stop the application: ```passenger stop```
 
 For manual test in a deployed version:
 - Our dev-branch is deployed under: https://mammooc-dev.herokuapp.com/
