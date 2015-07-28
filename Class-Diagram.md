@@ -1,0 +1,1 @@
+![](images/class-diagram.png)
