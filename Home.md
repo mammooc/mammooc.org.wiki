@@ -14,6 +14,7 @@ Welcome to the mammooc wiki!
 * [Deployment with Docker](Deployment with Docker)
 * [Enable SSL](Enable SSL)
 * [Set up Vagrant](Vagrant Setup)
+* [Update ruby](Ruby version update)
 
 ### MOOC Standard
 * [[Adjustments|MOOC-Standard---Adjustments]]
