@@ -12,6 +12,7 @@ Welcome to the mammooc wiki!
 * [[Set up Amazon S3 Storage|Set-up-Amazon-S3-Storage]]
 * [[Set up paperclip with S3 Storage|paperclip-setup]]
 * [Deployment with Docker](Deployment with Docker)
+* [Development with Docker] (Development with Docker)
 * [Enable SSL](Enable SSL)
 * [Set up Vagrant](Vagrant Setup)
 * [Update ruby](Ruby version update)
