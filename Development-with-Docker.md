@@ -23,6 +23,6 @@ To run a specific spec run
 and obviously substitute the path to the spec you want to run.
 
 ## Code updates
-If you have changed code, usually you do not need to rebuild the images. There is a volume which maps the application root directory to the root directory of the repository on your filesystem. The code reload of rails works the same as if you were executing the application locally.
+If you have changed code, usually you do not need to rebuild the images. There is a volume which maps the application root directory within the container to the root directory of the repository on your filesystem. The code reload of rails works the same as if you were executing the application locally.
 
 The images will need to be rebuilt if you made changes to the Dockerfile and you want them to take effect. Another scenario is that you updated or added a gem that is required. In this case the images also need to be rebuilt.
