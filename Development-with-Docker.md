@@ -13,7 +13,8 @@ To run tests, you are recommended to use the separate `test-compose.yml` as your
 Setup the database:   
 `docker-compose -f test-compose.yml run --rm web rake db:create db:setup`
 
-To run all the tests `docker-compose -f test-compose.yml up` is sufficient.  
+To run all the tests `docker-compose -f test-compose.yml up` is sufficient. However this will not produce any output whle running the tests. If you want output, use this:   
+`docker-compose -f test-compose.yml run --rm web rspec`   
 To run some tests like all the model tests, rake tasks exist. You can look at them by running   
 `docker-compose -f test-compose.yml run --rm web rake -T`
 
